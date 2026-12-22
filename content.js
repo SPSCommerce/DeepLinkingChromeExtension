@@ -47,7 +47,7 @@ function addButtonToERP() {
 
     // Create Deep Linking URL Event and add to button
     button.addEventListener('click', () => {
-      let url = new URL("https://commerce.spscommerce.com/fulfillment/redirect?keyword=" + inputField.value +  "&searchType=exact&documentType=Order&status=New,Open,Complete");
+      let url = new URL("https://commerce.spscommerce.com/fulfillment/redirect?keyword=" + encodeURIComponent(inputField.value) +  "&searchType=exact&documentType=Order&status=New,Open,Complete");
 		window.open(url, '_blank');
     });
 
